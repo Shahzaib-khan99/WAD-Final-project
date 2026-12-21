@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Request Form - SmartAI Library</title>
+  <link rel="stylesheet" href="form-style.css">
+  <link rel="icon" type="image/svg+xml" href="../assets/smartai-logo.svg">
+</head>
+<body>
+  <a class="form-brand" href="../index.html"><img src="../assets/smartai-logo.svg" alt=""> <span>SmartAI Library</span></a>
+  <main class="form-page">
+    <a class="back-link" href="../index.html">&larr; Back to SmartAI Library</a>
+    <h1>Request a New Book</h1>
+    <p class="intro">Can't find a title in our catalog? Ask the library to add it.</p>
+
+    <form id="requestForm" novalidate>
+
+      <div class="field">
+        <label for="studentName">Your Name *</label>
+        <input type="text" id="studentName" name="studentName" placeholder="e.g. Ali Raza">
+        <span class="error-msg" id="studentName-error"></span>
+      </div>
+
+      <div class="field">
+        <label for="studentId">Student ID * (format: BSE-1234)</label>
+        <input type="text" id="studentId" name="studentId" placeholder="BSE-1234">
+        <span class="error-msg" id="studentId-error"></span>
+      </div>
+
+      <div class="field">
+        <label for="email">University Email *</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com">
+        <span class="error-msg" id="email-error"></span>
+      </div>
+
+      <div class="field">
+        <label for="bookTitle">Book Title *</label>
+        <input type="text" id="bookTitle" name="bookTitle" placeholder="e.g. Structure and Interpretation of Computer Programs">
+        <span class="error-msg" id="bookTitle-error"></span>
+      </div>
+
+      <div class="field">
+        <label for="isbn">ISBN * (10 or 13 digits, hyphens allowed)</label>
+        <input type="text" id="isbn" name="isbn" placeholder="978-0-13-235088-4">
+        <span class="error-msg" id="isbn-error"></span>
+      </div>
+
+      <div class="field">
+        <label for="copies">Copies Needed * (1 to 5)</label>
+        <input type="number" id="copies" name="copies" placeholder="1">
+        <span class="error-msg" id="copies-error"></span>
+      </div>
+
+      <div class="field">
+        <label for="category">Category *</label>
+        <select id="category" name="category">
+          <option value="">-- Select a category --</option>
+          <option value="technology">Technology</option>
+          <option value="science">Science</option>
+          <option value="fiction">Fiction</option>
+          <option value="history">History</option>
+        </select>
+        <span class="error-msg" id="category-error"></span>
+      </div>
+
+      <div class="field" id="urgency-group">
+        <span class="group-label">Urgency *</span>
+        <label class="inline"><input type="radio" name="urgency" value="low"> Low</label>
+        <label class="inline"><input type="radio" name="urgency" value="normal"> Normal</label>
+        <label class="inline"><input type="radio" name="urgency" value="high"> High</label>
+        <span class="error-msg" id="urgency-error"></span>
+      </div>
+
+      <button type="submit" class="submit-btn">Submit Request</button>
+    </form>
+  </main>
+
+  <script src="submission.js"></script>
+  <script src="063_Fahim.js"></script>
+</body>
+</html>

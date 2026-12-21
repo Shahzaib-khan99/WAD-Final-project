@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover books by title or author from SmartAI Library and the Open Library catalogue.">
+  <title>Discover Books | SmartAI Library</title>
+  <link rel="stylesheet" href="../../index.css">
+  <link rel="icon" type="image/svg+xml" href="../../assets/smartai-logo.svg">
+  <link rel="stylesheet" href="../css/discover.css">
+</head>
+<body data-root="../../" data-page="discover">
+  <main class="main-content discover-page">
+    <header class="page-heading discover-heading">
+      <h1>Discover Books</h1>
+      <p>Find a book by its title or author. Search the SmartAI collection and the wider Open Library catalogue.</p>
+      <form id="discover-search-form" class="discover-search search-box">
+        <select id="discover-search-field" class="form-input" aria-label="Search by">
+          <option value="all">All fields</option>
+          <option value="title">Book title</option>
+          <option value="author">Author</option>
+        </select>
+        <input id="discover-search-input" class="search-input" type="search" placeholder="Try Clean Code or Robert C. Martin" autocomplete="off" aria-label="Book title or author">
+        <button class="btn" type="submit">Search</button>
+      </form>
+      <p class="catalogue-note">Open Library search is free and does not need an API key. Book reading or borrowing availability depends on each edition.</p>
+    </header>
+
+    <div class="discover-layout">
+      <section class="discover-results-panel">
+        <div class="discover-results-head">
+          <p class="results-info" id="results-info">Loading the library collection…</p>
+          <span class="catalogue-source">SmartAI Library + Open Library</span>
+        </div>
+        <div id="discover-feedback" aria-live="polite"></div>
+        <div id="book-list" class="discover-grid"></div>
+        <p id="no-books" class="empty-state" hidden>No books found. Try searching by a different title or author.</p>
+      </section>
+
+      <aside class="panel shortlist-panel">
+        <div class="shelf-panel-heading">
+          <span class="shelf-panel-icon" aria-hidden="true">▤</span>
+          <h2>My Shelf</h2>
+        </div>
+        <p class="shelf-intro">Save a book with one click. It appears in My Shelf immediately—no login required.</p>
+        <div id="summary-stats" class="summary-stats"></div>
+        <ul id="shortlist-list" class="shortlist-list"></ul>
+        <a class="btn" href="shelf.html">Open My Shelf</a>
+        <p id="shelf-sync-note" class="shelf-sync-note">Your shelf is saved in this browser.</p>
+      </aside>
+    </div>
+  </main>
+  <script src="../../data/books.js"></script>
+  <script src="../../index.js"></script>
+  <script src="../js/discover.js"></script>
+</body>
+</html>

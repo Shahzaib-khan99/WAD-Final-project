@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Optional SmartAI Library member account. You can use My Shelf and the Study Hub without signing in.">
+  <title>Member Login | SmartAI Library</title>
+  <link rel="stylesheet" href="../../index.css">
+  <link rel="icon" type="image/svg+xml" href="../../assets/smartai-logo.svg">
+  <link rel="stylesheet" href="../css/login.css">
+</head>
+<body data-root="../../" data-page="login">
+  <main class="main-content">
+    <header class="page-heading">
+<h1>Welcome to your library.</h1>
+      <p>Sign in or create an account to save books, sync your reading progress and access your personal shelf.</p>
+    </header>
+    <div class="auth-grid">
+      <section class="panel">
+        <h2>Log in</h2>
+        <form id="login-form" novalidate>
+          <div class="form-group"><label class="form-label" for="login-email">Email address</label><input class="form-input" id="login-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required></div>
+          <div class="form-group"><label class="form-label" for="login-pass">Password</label><input class="form-input" id="login-pass" name="password" type="password" minlength="8" placeholder="Your password" autocomplete="current-password" required></div>
+          <button class="btn" type="submit">Sign in</button>
+        </form>
+      </section>
+      <section class="panel">
+        <h2>Create an account</h2>
+        <form id="signup-form" novalidate>
+          <div class="form-group"><label class="form-label" for="signup-name">Full name</label><input class="form-input" id="signup-name" name="name" type="text" minlength="2" maxlength="60" placeholder="Your name" autocomplete="name" required></div>
+          <div class="form-group"><label class="form-label" for="signup-email">Email address</label><input class="form-input" id="signup-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required></div>
+          <div class="form-group"><label class="form-label" for="signup-pass">Password</label><input class="form-input" id="signup-pass" name="password" type="password" minlength="8" maxlength="128" placeholder="At least 8 characters" autocomplete="new-password" required></div>
+          <div class="form-group"><label class="form-label" for="signup-confirm">Confirm password</label><input class="form-input" id="signup-confirm" type="password" minlength="8" maxlength="128" placeholder="Repeat your password" autocomplete="new-password" required></div>
+          <button class="btn" type="submit">Create account</button>
+        </form>
+      </section>
+    </div>
+    <p class="auth-security-note">Passwords are hashed on the server, and member sessions use an HttpOnly cookie. Do not share your account password.</p>
+  </main>
+  <script src="../../data/books.js"></script>
+  <script src="../../index.js"></script>
+  <script src="../js/login.js"></script>
+</body>
+</html>

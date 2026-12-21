@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Study with SmartAI: ask book questions, create quizzes and look up English vocabulary.">
+  <title>Study Hub | SmartAI Library</title>
+  <link rel="stylesheet" href="../../index.css">
+  <link rel="icon" type="image/svg+xml" href="../../assets/smartai-logo.svg">
+  <link rel="stylesheet" href="../css/study-hub.css">
+</head>
+<body data-root="../../" data-page="study-hub">
+  <main class="main-content study-page">
+    <header class="study-hero">
+      <div class="study-hero-copy">
+        <h1>Study Hub</h1>
+        <p>Use your books as a starting point for better learning. Ask questions, practise a topic and find the meaning of unfamiliar words.</p>
+        <div class="study-hero-links">
+          <a class="btn" href="#assistant">Ask SmartAI</a>
+          <a class="btn btn-light" href="#quiz">Create a quiz</a>
+        </div>
+      </div>
+      <div class="study-hero-image">
+        <img src="../../assets/cover-placeholder.svg" data-src="../../assets/features/study-hub-main.jpg" alt="Books, laptop, notebook and reading desk inside a warm library" loading="lazy" decoding="async">
+      </div>
+    </header>
+
+    <nav class="hub-nav" aria-label="Study hub sections">
+      <a href="#assistant">AI assistant</a>
+      <a href="#quiz">Practice quiz</a>
+      <a href="#dictionary">Dictionary</a>
+    </nav>
+
+    <section id="assistant" class="hub-section">
+      <div class="section-heading">
+        <div>
+          <h2>Ask the SmartAI assistant</h2>
+          <p>Get explanations, book guidance and study support from your library-aware AI tutor.</p>
+        </div>
+      </div>
+      <div class="ai-layout">
+        <section class="panel ai-chat-panel" aria-label="SmartAI chat assistant">
+          <div class="ai-chat-topbar">
+            <div class="ai-brand-avatar"><img src="../../assets/smartai-logo.svg" alt="SmartAI" width="42" height="42"></div>
+            <div class="ai-chat-brand-copy">
+              <h3>SmartAI Study Assistant</h3>
+              <p>Google Gemini · Your library learning companion</p>
+            </div>
+            <div class="ai-connection-pill" id="ai-connection-pill">
+              <span class="ai-connection-dot"></span>
+              <span>Checking connection</span>
+            </div>
+          </div>
+
+          <div class="ai-chat-content">
+            <div class="ai-context-row">
+              <label for="ai-book-context">Use a book as context</label>
+              <select id="ai-book-context" class="form-input">
+                <option value="">General study question</option>
+              </select>
+            </div>
+            <div class="ai-quick-prompts" aria-label="Suggested questions">
+              <button type="button" data-prompt="Explain this topic in simple words and give one practical example.">Explain simply</button>
+              <button type="button" data-prompt="Give me a clear summary and the five most important points.">Summarise a topic</button>
+              <button type="button" data-prompt="Create a short study plan for this topic.">Make a study plan</button>
+              <button type="button" data-prompt="Recommend a useful book from the SmartAI Library for this topic.">Recommend a book</button>
+            </div>
+            <div id="ai-messages" class="ai-messages" role="log" aria-live="polite" aria-label="AI conversation" aria-relevant="additions">
+              <article class="ai-message assistant welcome-message">
+                <div class="ai-message-avatar">S</div>
+                <div class="ai-message-body">
+                  <div class="ai-message-meta"><span class="ai-message-label">SmartAI</span><span class="ai-message-time">Your study assistant</span></div>
+                  <p class="ai-message-text">Hello! I can explain programming concepts, help you understand a book, recommend titles from the library and prepare practice quizzes. What are you learning today?</p>
+                </div>
+              </article>
+            </div>
+            <div class="ai-chat-tools">
+              <span id="ai-status" role="status">Checking Gemini connection…</span>
+              <button type="button" id="clear-chat" class="ai-clear-button">Clear chat</button>
+            </div>
+            <form id="ai-chat-form" class="ai-chat-form">
+              <label class="sr-only" for="ai-question">Your question</label>
+              <textarea id="ai-question" class="form-input" rows="2" maxlength="4000" placeholder="Ask about a book, programming concept or study topic…" required></textarea>
+              <button class="btn ai-send-button" id="ai-send" type="submit">
+                <span>Send</span><span aria-hidden="true">➜</span>
+              </button>
+            </form>
+            <p class="ai-composer-hint">Press Enter to send · Shift + Enter for a new line</p>
+          </div>
+        </section>
+
+        <aside class="panel ai-info-panel">
+          <div class="study-info-image"><img src="../../assets/cover-placeholder.svg" data-src="../../assets/features/study-hub.jpg" alt="Study resources in a modern library" loading="lazy" decoding="async"></div>
+          <div class="ai-info-content">
+            <span class="ai-info-label">YOUR LEARNING SPACE</span>
+            <h3>Make every study session count</h3>
+            <p>Use your reading list and the AI tutor together. Choose a book, ask focused questions and practise what you learn.</p>
+            <div class="ai-feature-list">
+              <div><span class="ai-feature-icon">01</span><span><strong>Understand</strong><small>Clear explanations and examples</small></span></div>
+              <div><span class="ai-feature-icon">02</span><span><strong>Explore</strong><small>Book ideas and recommendations</small></span></div>
+              <div><span class="ai-feature-icon">03</span><span><strong>Practise</strong><small>Quizzes and revision plans</small></span></div>
+            </div>
+            <a class="ai-info-link" href="#quiz">Go to practice quiz <span aria-hidden="true">→</span></a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="quiz" class="hub-section">
+      <div class="section-heading"><div><h2>Practice what you learn</h2><p>Generate a five-question multiple-choice quiz about any topic.</p></div></div>
+      <div class="panel quiz-panel">
+        <form id="quiz-form">
+          <div class="search-box">
+            <input id="quiz-topic" class="search-input" type="text" maxlength="500" placeholder="Enter a topic, for example: JavaScript arrays" required>
+            <button class="btn" id="quiz-button" type="submit">Generate quiz</button>
+          </div>
+        </form>
+        <div id="quiz-feedback" aria-live="polite"></div>
+        <div id="quiz-result" class="ai-response quiz-result" hidden></div>
+      </div>
+    </section>
+
+    <section id="dictionary" class="hub-section">
+      <div class="section-heading dictionary-title-row">
+        <div class="dictionary-brand">
+          <img src="../../assets/dictionary-icon.svg" alt="Dictionary logo" width="52" height="52">
+          <div><h2>Dictionary</h2><p>Look up definitions, pronunciation, examples and related words.</p></div>
+        </div>
+      </div>
+      <div class="panel dictionary-panel">
+        <form id="dictionary-search-form" class="dictionary-search">
+          <input id="dictionary-word" class="form-input" type="search" maxlength="80" placeholder="Enter an English word…" autocomplete="off" required>
+          <button class="btn" type="submit">Find meaning</button>
+        </form>
+        <div class="dictionary-quick-words" id="dictionary-quick-words" aria-label="Suggested words"></div>
+        <div id="dict-result" class="dict-result" aria-live="polite">
+          <p class="dict-placeholder">Your word meaning will appear here.</p>
+        </div>
+        <p class="dictionary-credit">Definitions provided by Free Dictionary API. English word lookup does not require an API key.</p>
+      </div>
+    </section>
+  </main>
+  <script src="../../data/books.js"></script>
+  <script src="../../index.js"></script>
+  <script src="../js/study-hub.js"></script>
+</body>
+</html>

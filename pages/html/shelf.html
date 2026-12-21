@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Your personal SmartAI Library reading shelf and progress tracker.">
+  <title>My Reading Shelf | SmartAI Library</title>
+  <link rel="stylesheet" href="../../index.css">
+  <link rel="icon" type="image/svg+xml" href="../../assets/smartai-logo.svg">
+  <link rel="stylesheet" href="../css/shelf.css">
+</head>
+<body data-root="../../" data-page="shelf">
+  <main class="main-content shelf-page">
+    <section class="shelf-hero">
+      <div class="shelf-hero-copy">
+<h1>My Reading Shelf</h1>
+        <p>All the books you choose in Discover are collected here automatically. Track your progress, finish a book and keep your next read close.</p>
+        <div class="shelf-hero-actions">
+          <a class="btn" href="discover.html">Explore books</a>
+          <a class="shelf-hero-link" href="../html/study-hub.html">Study with SmartAI →</a>
+        </div>
+        <span class="shelf-save-note"><span class="save-dot"></span> No login required · Your shelf saves automatically</span>
+      </div>
+      <div class="shelf-hero-visual">
+        <img src="../../assets/cover-placeholder.svg" data-src="../../assets/features/shelf-management.jpg" alt="A stack of books in a warm, green library reading space" loading="lazy" decoding="async">
+      </div>
+    </section>
+
+    <div id="shelf-feedback" aria-live="polite"></div>
+
+    <section class="shelf-stats" id="stats-grid" aria-label="Your reading statistics"></section>
+
+    <section class="shelf-collection">
+      <div class="shelf-section-heading">
+        <div>
+<h2>Books saved for you</h2>
+          <p id="shelf-results-info">Loading your saved books…</p>
+        </div>
+        <div class="shelf-tools">
+          <label class="sort-label" for="shelf-sort">Sort</label>
+          <select id="shelf-sort" class="form-input">
+            <option value="recent">Recently added</option>
+            <option value="title">Title A–Z</option>
+            <option value="progress">Reading progress</option>
+          </select>
+        </div>
+      </div>
+
+      <nav class="shelf-tabs" aria-label="Filter shelf by reading status">
+        <button class="shelf-tab active" type="button" data-filter="all">All books <span id="all-count">0</span></button>
+        <button class="shelf-tab" type="button" data-filter="want-to-read">Want to read <span id="want-count">0</span></button>
+        <button class="shelf-tab" type="button" data-filter="reading">Currently reading <span id="reading-count">0</span></button>
+        <button class="shelf-tab" type="button" data-filter="completed">Finished <span id="completed-count">0</span></button>
+      </nav>
+
+      <div id="shelf-grid" class="shelf-grid"></div>
+
+      <section id="shelf-empty" class="shelf-empty" hidden>
+        <div class="empty-book-icon">✦</div>
+<h2>Your shelf is waiting for its first book.</h2>
+        <p>Open Discover, choose a book and press <strong>Add to My Shelf</strong>. It will appear here straight away—no login form or extra step.</p>
+        <a class="btn" href="discover.html">Find your first book</a>
+      </section>
+
+      <p id="shelf-filter-empty" class="shelf-filter-empty" hidden>No books in this section yet. Choose another shelf tab to see your saved books.</p>
+    </section>
+  </main>
+  <script src="../../data/books.js"></script>
+  <script src="../../index.js"></script>
+  <script src="../js/shelf.js"></script>
+</body>
+</html>

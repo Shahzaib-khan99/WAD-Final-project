@@ -1,0 +1,20 @@
+{
+  "name": "smartai-library-website",
+  "version": "3.2.0",
+  "private": true,
+  "description": "SmartAI Library 3.2 - HTML, CSS, JavaScript, Google Gemini and MongoDB Atlas",
+  "scripts": {
+    "dev": "node server.js",
+    "deploy": "npx vercel --prod",
+    "check": "node scripts/check-project.js",
+    "start": "node server.js",
+    "test:ai": "node scripts/test-ai-route.js",
+    "test:gemini": "node scripts/test-gemini.js"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "dependencies": {
+    "mongodb": "^6.13.0"
+  }
+}
