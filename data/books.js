@@ -53,7 +53,7 @@ var books = [
   {
     "id": 5,
     "title": "Dune",
-    "author": "Frank Herbert",
+    "author": "Frank Herbert", 
     "category": "Fiction",
     "pages": 688,
     "isbn": "9780441172719",
