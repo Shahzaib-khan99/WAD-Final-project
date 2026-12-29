@@ -127,7 +127,7 @@ var books = [
     "summary": "The standard reference on neural networks, covering the mathematics, core algorithms, and research directions.",
     "shortSummary": "The standard reference on modern neural networks.",
     "cover": "assets/covers/optimized/cover-deep-learning.webp"
-  },
+  }, 
   {
     "id": 11,
     "title": "Deep Work",
