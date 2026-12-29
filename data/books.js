@@ -3,7 +3,7 @@ var books = [
     "id": 1,
     "title": "Designing Data-Intensive Applications",
     "author": "Martin Kleppmann",
-    "category": "Technology",
+    "category": "Technology", 
     "pages": 616,
     "isbn": "9781449373320",
     "match": 98,
