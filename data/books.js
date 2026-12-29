@@ -90,7 +90,7 @@ var books = [
     "cover": "assets/covers/optimized/cover-pragmatic-programmer.webp"
   },
   {
-    "id": 8,
+    "id": 8, 
     "title": "Hands-On Machine Learning with Scikit-Learn, Keras & TensorFlow",
     "author": "Aurélien Géron",
     "category": "Technology",
