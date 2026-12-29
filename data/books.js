@@ -131,7 +131,7 @@ var books = [
   {
     "id": 11,
     "title": "Deep Work",
-    "author": "Cal Newport",
+    "author": "Cal Newport", 
     "category": "Self-Help",
     "pages": 304,
     "isbn": "9781455586691",
