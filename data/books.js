@@ -24,7 +24,7 @@ var books = [
     "summary": "Teaches developers how to distinguish good code from bad code and transform messy codebases into clean, readable software.",
     "shortSummary": "Practical principles and patterns for writing readable, maintainable, and clean software.",
     "cover": "assets/covers/optimized/cover-clean-code.webp"
-  },
+  }, 
   {
     "id": 3,
     "title": "Atomic Habits",
